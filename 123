@@ -1,0 +1,15 @@
+from PIL import Image, ImageDraw
+
+img = Image.new("RGB", (400, 400), "white")
+draw = ImageDraw.Draw(img)
+
+# Lòng bàn tay
+draw.rectangle((150, 200, 250, 320), fill="peachpuff", outline="black")
+
+# Các ngón tay (trung tính)
+draw.rectangle((155, 140, 175, 200), fill="peachpuff", outline="black")
+draw.rectangle((180, 120, 200, 200), fill="peachpuff", outline="black")
+draw.rectangle((205, 130, 225, 200), fill="peachpuff", outline="black")
+draw.rectangle((230, 150, 250, 200), fill="peachpuff", outline="black")
+
+img.show()
